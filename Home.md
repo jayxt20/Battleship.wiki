@@ -14,8 +14,10 @@ Une personne pourra définir les paramètres de jeux(mode et type) puis initiali
 Un diagramme d'activité va nous permettre de schématiser le scénario d'un cas d'utilisation et de le détailler.
 On y mettra en relief, la succession des actions effectuées par les acteurs.
 
-1. Diagramme d'activité pour le type de jeu bataille Navale
+1.
 ![](https://cacoo.com/diagrams/bScpa1S9A4irmtL2-585D9.png)
+
+2.![](https://cacoo.com/diagrams/bScpa1S9A4irmtL2-009DB.png)
 
 
 
