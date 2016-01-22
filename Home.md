@@ -2,6 +2,14 @@
 ### Préparé par : Ramanantsoa Jessica, Garapati Vivek et Yu Ziru
 
 # SOMMAIRE
+### I-Diagramme de cas d'utilisation
+### II-Diagrammes d'activité
+    1-type bataille navale
+    2-Mission Radar
+    3-opération artillerie
+    4-alerte rouge
+
+
 ## I-Diagramme de cas d'utilisation
 ![](https://cacoo.com/diagrams/YEZSq8IC7ET1OjP9-B5EE2.png)
 
