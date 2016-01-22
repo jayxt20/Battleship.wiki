@@ -1,13 +1,14 @@
 # RAPPORT D'ANALYSE ET DE CONCEPTION
 ### Préparé par : Ramanantsoa Jessica, Garapati Vivek et Yu Ziru
+comptes rendus sous forme PDF disponibles sur [google drive](https://drive.google.com/folderview?id=0B3pllpr0lUhpYlBGVEM3ZVU1RjA&usp=sharing)
 
 # SOMMAIRE
 ### I-Diagramme de cas d'utilisation
 ### II-Diagrammes d'activité
-    1-type bataille navale
-    2-Mission Radar
-    3-opération artillerie
-    4-alerte rouge
+1-type bataille navale
+2-Mission Radar
+3-opération artillerie
+4-alerte rouge
 
 
 ## I-Diagramme de cas d'utilisation
@@ -22,10 +23,11 @@ Une personne pourra définir les paramètres de jeux(mode et type) puis initiali
 Un diagramme d'activité va nous permettre de schématiser le scénario d'un cas d'utilisation et de le détailler.
 On y mettra en relief, la succession des actions effectuées par les acteurs.
 
-1.
+1.type bataille navale
 ![](https://cacoo.com/diagrams/bScpa1S9A4irmtL2-585D9.png)
 
-2.![](https://cacoo.com/diagrams/bScpa1S9A4irmtL2-009DB.png)
+2.Mission Radar
+![](https://cacoo.com/diagrams/bScpa1S9A4irmtL2-009DB.png)
 
 
 
