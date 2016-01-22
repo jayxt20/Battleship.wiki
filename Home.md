@@ -19,7 +19,7 @@ Le diagramme de cas d'utilisation nous permet d'identifier les acteurs de notre 
 Une personne pourra définir les paramètres de jeux(mode et type) puis initialiser la partie. Il y a deux joueurs.  Initialement, les deux joueurs on la possibilité de choisir au moins un navire dans leur flotte. Un joueur peut être sur le point d'attaquer ou se faire attaquer.
  La façon d'attaquer varie selon le type de jeu sélectionné. Les deux joueurs reçoivent une notification du résultat après chaque coup ensuite ,l'attaquant passe le tour à son adversaire.
 
-## I-Diagramme d'activité
+## II-Diagrammes d'activité
 Un diagramme d'activité va nous permettre de schématiser le scénario d'un cas d'utilisation et de le détailler.
 On y mettra en relief, la succession des actions effectuées par les acteurs.
 
