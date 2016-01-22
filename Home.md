@@ -11,7 +11,13 @@ Une personne pourra définir les paramètres de jeux(mode et type) puis initiali
  La façon d'attaquer varie selon le type de jeu sélectionné. Les deux joueurs reçoivent une notification du résultat après chaque coup ensuite ,l'attaquant passe le tour à son adversaire.
 
 ## I-Diagramme d'activité
-Un diagramme d'activité complète le diagramme de cas d'utilisation. Ils vont nous permettre de schématiser le scénario d'un cas d'utilisation et de le détailler.
+Un diagramme d'activité va nous permettre de schématiser le scénario d'un cas d'utilisation et de le détailler.
+On y mettra en relief, la succession des actions effectuées par les acteurs.
+
+1. Diagramme d'activité pour le type de jeu bataille Navale
+![](https://cacoo.com/diagrams/bScpa1S9A4irmtL2-585D9.png)
+
+
 
 
 
