@@ -29,6 +29,12 @@ On y mettra en relief, la succession des actions effectuées par les acteurs.
 2. Mission Radar
 ![](https://cacoo.com/diagrams/bScpa1S9A4irmtL2-009DB.png)
 
+2. Artillerie
+![](https://cacoo.com/diagrams/bScpa1S9A4irmtL2-BB8AA.png)
+
+3. Alerte Rouge
+![](https://cacoo.com/diagrams/bScpa1S9A4irmtL2-A4156.png)
+
 
 
 
