@@ -38,11 +38,16 @@ On y mettra en relief, la succession des actions effectuées par les acteurs.
 4. Regarder démo
 ![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-E04AC.png)
 
-5.![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-EC78D.png)
-6.![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-98B06.png)
-7.![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-0AB36.png)
-8.![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-7FC9C.png)
-9.![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-7FC9C.png)
+5. Humain VS Machine
+![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-EC78D.png)
+
+6. Humain VS Humain
+![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-98B06.png)
+
+7. Choisir et placer les Navires
+![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-0AB36.png)
+8. Attaquer
+![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-7FC9C.png)
 
 
 
