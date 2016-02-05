@@ -49,6 +49,9 @@ On y mettra en relief, la succession des actions effectuées par les acteurs.
 8. Attaquer
 ![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-7FC9C.png)
 
+##Diagramme de classe
+![Diagramme de classe](https://cacoo.com/diagrams/snOeTwAjXN81sCCI-4B94F.png)
+
 
 
 
