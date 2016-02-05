@@ -1,6 +1,5 @@
 # RAPPORT D'ANALYSE ET DE CONCEPTION
 ### Préparé par : Ramanantsoa Jessica, Garapati Vivek et Yu Ziru
-comptes rendus sous forme PDF disponibles sur [google drive](https://drive.google.com/folderview?id=0B3pllpr0lUhpYlBGVEM3ZVU1RjA&usp=sharing)
 
 # SOMMAIRE
 ### I-Diagramme de cas d'utilisation
