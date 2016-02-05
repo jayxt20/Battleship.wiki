@@ -35,6 +35,14 @@ On y mettra en relief, la succession des actions effectuées par les acteurs.
 3. Alerte Rouge
 ![](https://cacoo.com/diagrams/bScpa1S9A4irmtL2-A4156.png)
 
+4. Regarder démo
+![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-E04AC.png)
+
+5.![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-EC78D.png)
+6.![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-98B06.png)
+7.![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-0AB36.png)
+8.![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-7FC9C.png)
+9.![](https://cacoo.com/diagrams/Lc4NEE1rG9DXvqx4-7FC9C.png)
 
 
 
